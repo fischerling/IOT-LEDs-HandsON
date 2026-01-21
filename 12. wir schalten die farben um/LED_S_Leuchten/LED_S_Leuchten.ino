@@ -1,3 +1,4 @@
+// Copyright 2020-2023 Robert Siegel. Siehe LICENSE
 #include <Adafruit_NeoPixel.h>
 
 // wir legen fest das der D4 PIN für die Kommunikation benutzt wird

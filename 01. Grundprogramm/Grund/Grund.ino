@@ -1,3 +1,4 @@
+// Copyright 2020-2023 Robert Siegel. Siehe LICENSE
 //Kommentar diese Zeile hat keine Auswirkung auf dem was der ESP macht
 
 // Unter File --> preferences --> Aditional Boards --> http://arduino.esp8266.com/stable/package_esp8266com_index.json

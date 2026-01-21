@@ -1,3 +1,4 @@
+// Copyright 2020-2023 Robert Siegel. Siehe LICENSE
 // nun erweitern wir um unsere erste Abfrage
 // das Programm soll nur noch den eingegebenen Text darstellen wenn auch wirklich 
 // ein Text gesendet wurde

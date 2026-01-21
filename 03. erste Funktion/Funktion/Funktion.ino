@@ -1,3 +1,4 @@
+// Copyright 2020-2023 Robert Siegel. Siehe LICENSE
 // nun zu unserem ersten Programm was auch wirklich was macht
 
 // eine Variable in einer Variable werden Werte gespeichert diese können auch verändert werden.

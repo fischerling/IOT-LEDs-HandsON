@@ -1,3 +1,4 @@
+// Copyright 2020-2023 Robert Siegel. Siehe LICENSE
 // nun erweitern wir unsere Kommunikation das nicht nur unser ESP uns Text senden kann 
 // Sondern der Comuter kann nun auch eine Nachricht an den ESP senden kann
 // Öffne hierfür unter "Werkzeuge" --> "Serial Monitor"

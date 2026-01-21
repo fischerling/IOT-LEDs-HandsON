@@ -1,3 +1,4 @@
+// Copyright 2020-2023 Robert Siegel. Siehe LICENSE
 // Schreibe ein Programm welches mit dem Serial Monitor 
 // Kommuniziert und lass bei einer übergebenen 1 die LED blinken
 // und wenn du 0 übergibst dann soll die LED ausgehen

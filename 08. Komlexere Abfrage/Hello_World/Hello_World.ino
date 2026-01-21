@@ -1,3 +1,4 @@
+// Copyright 2020-2023 Robert Siegel. Siehe LICENSE
 // nun machen wir unsere Abfrage ewas anders aber mit dem selben Ziel
 
 // Zähler in welcher Schleifendurchgang wir uns befinden

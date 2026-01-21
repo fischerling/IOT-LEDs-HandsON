@@ -1,3 +1,4 @@
+// Copyright 2020-2023 Robert Siegel. Siehe LICENSE
 // Wir laden eine Bibliothek in unser Projek, die die Kommunikation mit den LED's steuert.
 // Hierfür müssen nun die Pins erstmal angesteckt werden: 5 Volt an 3 Volt, GND an GND und DIN auf D4.
 // Unter Tools --> Manage Librarys --> NeoPixel --> Install Adafruit DMA neopixel Library 1.3.0

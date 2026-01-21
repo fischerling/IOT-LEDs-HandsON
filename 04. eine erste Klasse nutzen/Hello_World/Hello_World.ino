@@ -1,3 +1,4 @@
+// Copyright 2020-2023 Robert Siegel. Siehe LICENSE
 // nun nutzen wir unsere erste Klasse
 // Eine Klasse ist eine Sammlung von Funktionen die ein andere Programmierer programmiert hat
 // Und für eine Aufgabe für andere Bereit gestellt hat
